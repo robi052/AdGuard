@@ -1,9 +1,15 @@
 ! Title: AdGuard DNS Filter - Croatia & Balkans Custom
 ! Homepage: https://github.com/robi052/AdGuard
 ! Issues: https://github.com/robi052/AdGuard/issues
+<<<<<<< HEAD
 ! Description: Filteri za AdGuard Home bazirani na hrvatskim portalima i regionalnim oglasnim mrežama.
 ! Version: 1.3.1
 ! Last modified: 2026-12-28T19:36:00
+=======
+! Description: DNS filter za AdGuard Home i Pi-hole s fokusom na Hrvatsku i regiju. Blokira regionalne oglasne mreže, lažne trgovine i prevare, kladionice, praćenje i push spam.
+! Version: 1.3.7
+! Last modified: 2026-10-03T14:30:00
+>>>>>>> 0700e1b9257f07dc613817ef409ceb0242cc25a8
 ! Expires: 7 days
 
 ! ----------------------------------------------------------------------
@@ -11,13 +17,7 @@
 ! ----------------------------------------------------------------------
 ! --- Native Ad Networks ---
 ||midas-network.com^
-||api.midas-network.com^
-||cdn.midas-network.com^
-||cdn2.midas-network.com^
-||images1.midas-network.com^
-||www.midas-network.com^
 ||monadplug.com^
-||cdn.monadplug.com^
 ||monadlead.com^
 ||advertisemedia.co^
 ||panel.advertisemedia.co^
@@ -32,26 +32,16 @@
 ! ----------------------------------------------------------------------
 ! Regionalne prevare i lažni povrati novca
 ||zastitaadria.com^
-||energyatf.store^
-||u-ponudi-danas.icu^
 
 ! Lažne trgovine i sumnjive stranice
 ||limitedcharm.com^
 ||0h7kjy.cn^
 ||24sata.tech^
 ||234doo.com^
-||chelart-events.fr^
 ||fungamess.games^
-||instacreativedeals.com^
 ||kfodjeos.com^
 ||lijeciprirodno.info^
 ||povratakprirodi.online^
-||ncvsn.com^
-||oddservice.live^
-||repappcloud.com^
-||ricid-influencerk.ct.ws^
-||topawardhere.life^
-||vanityfuse.com^
 
 ! ----------------------------------------------------------------------
 ! [MALWARE]
@@ -61,7 +51,6 @@
 ! ----------------------------------------------------------------------
 ! [DRUŠTVENE MREŽE I KOMUNIKACIJA]
 ! ----------------------------------------------------------------------
-||ads.aws.viber.com^
 ||rmp.rakuten.com^
 
 ! ----------------------------------------------------------------------
@@ -70,7 +59,7 @@
 ||admiral.hr^
 ||casinosenator.hr^
 ||senator.hr^
-||cdn.germaniasport.hr^
+||germaniasport.hr^
 ||roostake.com^
 
 ! ----------------------------------------------------------------------
@@ -80,16 +69,14 @@
 ||intercom.io^
 ||besttrackings.com^
 ||track.click999.com^
-||campaignharvest.com^
 
 ! ----------------------------------------------------------------------
 ! [SPAM I ISKOČUJUĆI PROZORI]
 ! ----------------------------------------------------------------------
 ||s-eu-1.pushpushgo.com^
-||modovia.de^
 ||mo01.biz^
-||spincireday.com^
 ||da.gd^
+||redirectthisclick.com^
 
 ! ----------------------------------------------------------------------
 ! [POTENCIJALNO KRIVE DETEKCIJE]
@@ -97,3 +84,7 @@
 ! Onemogućite ako koristite IPFS ili Bitpandu.
 ||bitpanda.com^
 ||ipfs.io^
+
+! BNB Smart Chain RPC - zloupotrebljava ga malware (ClearFake/EtherHiding) na hakiranim stranicama.
+! Onemogućite ako koristite kripto novčanike na BNB mreži (MetaMask, Trust Wallet).
+||bsc-dataseed.binance.org^
